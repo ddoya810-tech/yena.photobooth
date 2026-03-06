@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Dancing_Script, Cormorant_Garamond, Italianno } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const dancing = Dancing_Script({
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ko">
       <body className={`${dancing.variable} ${cormorant.variable} ${italianno.variable}`}>
         {children}
+        <Analytics />
       </body>
     </html>
   );
